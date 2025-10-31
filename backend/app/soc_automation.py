@@ -11,7 +11,7 @@ ACTION_CODES = {
     'left':  'KEY_LEFT',
     'right': 'KEY_RIGHT',
     'enter': 'KEY_ENTER',
-    # Add more if your SoC supports additional commands
+    # Add more SoC supports additional commands
 }
 
 SOC_CONTROL_ENDPOINT = '/api/remote'  # TODO: Update to real endpoint if needed.
